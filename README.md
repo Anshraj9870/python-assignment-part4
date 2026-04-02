@@ -112,5 +112,5 @@ The goal of this project is to understand the complete workflow, not to achieve 
 ---
 
 ## Author
-
-Anshraj
+**Ansh Raj**  
+Student Project – Data Analysis & Machine Learning
